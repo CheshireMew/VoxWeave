@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title description">
   <title id="title">Star history for CheshireMew/VoxWeave</title>
-  <desc id="description">Cumulative GitHub stars through 2026-11-21. Total: 251.</desc>
+  <desc id="description">Cumulative GitHub stars through 2026-11-24. Total: 252.</desc>
   <rect width="100%" height="100%" rx="12" fill="#0d1117"/>
   <g data-style="hand-drawn" font-family="Comic Sans MS,Segoe Print,Bradley Hand,cursive" fill="#f0f6fc">
     <text x="500.0" y="58" text-anchor="middle" font-size="34" font-weight="700">Star History</text>
@@ -21,17 +21,17 @@
     <text x="91" y="105.00" text-anchor="end" dominant-baseline="middle" font-size="17">500</text>
     <path d="M 105.00 557 L 106.00 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
     <text x="105.00" y="594" text-anchor="start" font-size="17">2026-08</text>
-    <path d="M 277.64 557 L 278.64 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="277.64" y="594" text-anchor="middle" font-size="17">2026-08</text>
-    <path d="M 450.29 557 L 451.29 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="450.29" y="594" text-anchor="middle" font-size="17">2026-09</text>
-    <path d="M 614.71 557 L 615.71 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="614.71" y="594" text-anchor="middle" font-size="17">2026-10</text>
-    <path d="M 787.36 557 L 788.36 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="787.36" y="594" text-anchor="middle" font-size="17">2026-10</text>
+    <path d="M 272.80 557 L 273.80 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="272.80" y="594" text-anchor="middle" font-size="17">2026-08</text>
+    <path d="M 448.60 557 L 449.60 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="448.60" y="594" text-anchor="middle" font-size="17">2026-09</text>
+    <path d="M 616.40 557 L 617.40 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="616.40" y="594" text-anchor="middle" font-size="17">2026-10</text>
+    <path d="M 792.20 557 L 793.20 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="792.20" y="594" text-anchor="middle" font-size="17">2026-11</text>
     <path d="M 960.00 557 L 961.00 567" fill="none" stroke="#f0f6fc" stroke-width="2.5" stroke-linecap="round"/>
     <text x="960.00" y="594" text-anchor="end" font-size="17">2026-11</text>
-    <path data-role="star-line" d="M 105.00 560.00 L 121.44 514.50 L 129.66 392.56 L 137.88 368.90 L 146.11 365.26 L 162.55 364.35 L 170.77 363.44 L 178.99 357.98 L 187.21 357.07 L 203.65 356.16 L 211.88 355.25 L 220.10 354.34 L 228.32 353.43 L 236.54 352.52 L 269.42 351.61 L 335.19 350.70 L 343.41 348.88 L 417.40 347.97 L 425.62 347.06 L 442.07 346.15 L 507.84 345.24 L 581.83 344.33 L 598.27 343.42 L 606.49 342.51 L 696.92 341.60 L 713.37 339.78 L 738.03 338.87 L 762.69 337.96 L 795.58 337.05 L 836.68 334.32 L 918.89 333.41 L 951.78 332.50 L 960.00 331.59" fill="none" stroke="#ff5a36" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path data-role="star-line" d="M 105.00 560.00 L 120.98 514.50 L 128.97 392.56 L 136.96 368.90 L 144.95 365.26 L 160.93 364.35 L 168.93 363.44 L 176.92 357.98 L 184.91 357.07 L 200.89 356.16 L 208.88 355.25 L 216.87 354.34 L 224.86 353.43 L 232.85 352.52 L 264.81 351.61 L 328.74 350.70 L 336.73 348.88 L 408.64 347.97 L 416.64 347.06 L 432.62 346.15 L 496.54 345.24 L 568.46 344.33 L 584.44 343.42 L 592.43 342.51 L 680.33 341.60 L 696.31 339.78 L 720.28 338.87 L 744.25 337.96 L 776.21 337.05 L 816.17 334.32 L 896.07 333.41 L 928.04 332.50 L 936.03 331.59 L 960.00 330.68" fill="none" stroke="#ff5a36" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
     <g data-role="signature" transform="translate(786 608)">
       <path d="M 12 0 L 15 9 L 25 6 L 18 14 L 26 21 L 16 18 L 12 28 L 9 18 L 0 22 L 7 14 L 0 7 L 9 10 Z" fill="none" stroke="#39d353" stroke-width="2.5" stroke-linejoin="round"/>
       <text x="34" y="18" fill="#9da7b3" font-size="15">project-steward</text>
