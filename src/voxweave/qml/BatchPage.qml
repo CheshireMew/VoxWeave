@@ -747,12 +747,13 @@ FolderDialog {
                                 Repeater {
                                     model: batchRule.failedItems
                                     delegate: RowLayout {
+                                        id: failedItem
                                         required property var modelData
                                         Layout.fillWidth: true
                                         Label {
                                             Layout.fillWidth: true
-                                            text: modelData.source_path + " · "
-                                                + (modelData.error || modelData.state)
+                                            text: failedItem.modelData.source_path + " · "
+                                                + (failedItem.modelData.error || failedItem.modelData.state)
                                             color: root.theme.danger
                                             font.pixelSize: 10
                                             elide: Text.ElideMiddle
@@ -762,8 +763,8 @@ FolderDialog {
                                             text: root.editingBatchId === String(batchRule.modelData.id)
                                                 ? "Retry with edited settings" : "Retry item"
                                             onClicked: root.bridge.batchRules.retryItem(
-                                                modelData.id,
-                                                root.retryVariant(modelData, batchRule.modelData))
+                                                failedItem.modelData.id,
+                                                root.retryVariant(failedItem.modelData, batchRule.modelData))
                                         }
                                     }
                                 }
